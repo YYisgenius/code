@@ -1,0 +1,6 @@
+items1 = [35, 12, 99, 68, 55, 35, 87]
+items2 = ['Python', 'Java', 'Go', 'Kotlin']
+items3 = [100, 12.3, 'Python', True]
+type(items1)  # [35, 12, 99, 68, 55, 35, 87]
+print(items2)  # ['Python', 'Java', 'Go', 'Kotlin']
+print(items3)  # [100, 12.3, 'Python', True]

@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000;
+    font-family: sans-serif;
+}
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+#loading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 24px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* Debug canvas for MediaPipe if needed, usually we hide it or overlay it */
+.output_canvas {
+    position: absolute;
+    width: 100px;
+    height: auto;
+    bottom: 0;
+    right: 0;
+    z-index: 2;
+    opacity: 0.5;
+}
